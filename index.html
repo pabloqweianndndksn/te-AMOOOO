@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amor - Página Personal</title>
+  <style>
+    :root{
+      --rosa: #ffd6e8;
+      --lila: #e8d8ff;
+      --blanco: #ffffff;
+      --pastel-card: rgba(255,255,255,0.6);
+      --texto: #3b2b3b;
+    }
+    *{box-sizing:border-box}
+    body,html{height:100%;margin:0;font-family: Poppins, Arial, Helvetica, sans-serif;color:var(--texto)}
+
+    .page{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem}
+
+    .page::before{
+      content:"";position:absolute;inset:0;background-size:cover;background-position:center;
+      filter:blur(8px) brightness(0.7);z-index:-2;
+      background-image: url('imagenes/fondo.jpg');
+    }
+
+    .overlay{position:absolute;inset:0;z-index:-1;background: linear-gradient(135deg, rgba(255,214,230,0.45), rgba(232,216,255,0.45));}
+
+    header{position:fixed;top:18px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+    .brand{background:var(--pastel-card);backdrop-filter:blur(6px);padding:8px 12px;border-radius:12px}
+
+    nav a{margin-left:8px;padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--texto);background:rgba(255,255,255,0.45);}
+    nav a:hover{transform:translateY(-2px)}
+
+    .card{background:rgba(255,255,255,0.7);backdrop-filter: blur(6px);padding:1.6rem;border-radius:18px;max-width:900px;width:100%;box-shadow:0 8px 30px rgba(0,0,0,0.08)}
+
+    h1{margin:0 0 0.4rem 0;font-size:2.1rem}
+    p.lead{margin-top:0;color:#5b465b}
+
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:center}
+    .profile-img{width:100%;height:280px;border-radius:12px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+
+    .poema{font-style:italic;font-size:1.05rem;line-height:1.6}
+
+    footer{position:fixed;bottom:18px;left:18px;right:18px;text-align:center;z-index:5}
+    .btn{display:inline-block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600;background:linear-gradient(90deg,var(--rosa),var(--lila));color:var(--texto)}
+
+    @media (max-width:800px){
+      .grid{grid-template-columns:1fr}
+      h1{font-size:1.6rem}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <strong>Para ella — Amor</strong>
+    </div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#gustos">Lo que le gusta</a>
+      <a href="#amor">Lo que siento</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="page">
+    <div class="overlay"></div>
+    <div class="card" style="text-align:center">
+      <h1>Mi inspiración</h1>
+      <p class="lead">Yuri, cada día a tu lado es un regalo que llena mi corazón de alegría.</p>
+      <div style="margin-top:1rem">
+        <img class="profile-img" src="imagenes/foto1.jpg" alt="Foto de ella">
+      </div>
+    </div>
+  </section>
+
+  <section id="gustos" class="page">
+    <div class="overlay"></div>
+    <div class="card">
+      <h1>Lo que le gusta</h1>
+      <p class="lead">Aquí está todo aquello que la hace única y especial, los detalles que la definen y que tanto amo de ella.</p>
+
+      <div style="margin-top:1rem">
+        <p>
+          Le gusta la comida. Cuando está de mal humor se aleja, no es malo, solo es para no tratarme mal y dejarla en paz un ratito para que se relaje. 
+          Le gusta el chocolate amargo y el color rosa. Cuando está estresada le gusta que la distraiga y que la trate bonito.
+        </p>
+        <p>
+          Tiene dos cuyos y un perrito, y dos lunares bajo cada ojo. A veces se queda dormida de repente, incluso hablando o escuchando. 
+          No le gusta que le quiten de su comida. No le gustan los mariscos, brócoli, calabacitas, nopales, chiles rellenos, ni la coliflor. 
+          Cumpleaños: 19 de agosto. Sus nombres son <strong>Cinthya Yuridia 🤩 Molinero Torres</strong>. Vive en Michoacán. 
+          Nuestro aniversario es cada 31 de octubre. Tiene un lunar en el brazo izquierdo y cuatro en la mano derecha. 
+          Le gusta el café cargado, más o menos dulce. Su cereal favorito son las Zucaritas. De Blackpink prefiere a Lisa. 
+          Calza 4.5. Le gusta <em>Cenicienta</em> y ha visto <em>Monster High</em>, <em>Winx</em>, <em>Hannah Montana</em> y <em>Naruto</em>; su personaje favorito es Sakura.
+        </p>
+        <p>
+          Le parece triste la historia de Itachi y Gaara. Los chícharos no le gustan. Sopas Maruchan solo sin ellos. 
+          Los mariscos no le gustan, pero sí el atún con jitomate, cebolla y elote. Los chiles en vinagre no los come en la noche. 
+          No le gusta tocar la carne cruda. Su caldo favorito es el de pollo. No mariscos, no nopales, no calabacitas, 
+          ni huevo a la mexicana o con jitomate. Pero sí le gusta mucho el hígado encebollado.
+        </p>
+
+        <img class="profile-img" src="imagenes/foto2.jpg" alt="Sus gustos">
+      </div>
+    </div>
+  </section>
+
+  <section id="amor" class="page">
+    <div class="overlay"></div>
+    <div class="card">
+      <h1>Lo que siento por ti</h1>
+      <p class="lead">No hay palabra que alcance, pero aquí dejo un poema para sus ojos y su sonrisa encantadora.</p>
+
+      <div style="margin-top:1rem">
+        <p class="poema">Tus ojos, dos luceros que en la noche guían mi calma;<br>
+        su brillo me dice historias que guardo en el alma.<br>
+        Tu sonrisa, como un cielo que abre la mañana,<br>
+        enciende el mundo entero y pinta mi esperanza.<br><br>
+        Te amo con el pulso tierno de mis días, con la certeza callada de mis noches.<br>
+        Te amo hasta donde llegan los susurros y más allá, donde nace cada sueño nuevo.</p>
+
+        <p style="margin-top:1rem;font-weight:600;text-align:center">Te lo digo sin medida: te amo demasiado.</p>
+
+        <img class="profile-img" src="imagenes/foto3.jpg" alt="Romántica">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a class="btn" href="#inicio">Volver al inicio</a>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^=\"#\"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if(el) el.scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
